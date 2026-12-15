@@ -173,7 +173,7 @@ const vietnameseProjectSources: ProjectSource[] = [
     tags: ["Website", "Interface Design"],
     visual: "kim-hien-van-tai",
     image: "/images/projects/kim-hien-van-tai.jpg",
-    href: "https://thiepmoicuoikimhien.vercel.app/",
+    href: "https://www.kismet-love.com/",
     label: "WEDDING INVITATION / WEBSITE",
     linkLabel: "Xem website",
     external: true,
